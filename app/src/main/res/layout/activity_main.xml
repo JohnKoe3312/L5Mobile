@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4E9E9"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtMain"
+        android:layout_width="426dp"
+        android:layout_height="97dp"
+        android:background="#2BD0DB"
+        android:gravity="center"
+        android:text="@string/txtTitle"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.025"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <TextView
+        android:id="@+id/txtBody"
+        android:layout_width="415dp"
+        android:layout_height="93dp"
+        android:gravity="center"
+        android:text="@string/txtBody"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.194"
+        tools:layout_editor_absoluteX="-2dp" />
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose your section"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtEdit"
+        app:layout_constraintVertical_bias="0.06" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupSection"
+        android:layout_width="403dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" >
+        <RadioButton
+            android:id="@+id/rdo110"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="110"
+            android:textSize="20sp"
+            android:layout_marginEnd="10dp"/>
+        <RadioButton
+            android:id="@+id/rdo114"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="114"
+            android:textSize="20sp"
+            android:layout_marginEnd="10dp"/>
+        <RadioButton
+            android:id="@+id/rdo115"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="115"
+            android:textSize="20sp"
+            android:layout_marginEnd="10dp"/>
+
+
+    </RadioGroup>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroupSection">
+
+        <CheckBox
+            android:id="@+id/CBOMusic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="music club"
+            android:textSize="18sp"/>
+        <CheckBox
+            android:id="@+id/CBOGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game club"
+            android:textSize="18sp"/>
+        <CheckBox
+            android:id="@+id/CBOArt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="art club"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="117dp"
+        android:layout_height="62dp"
+        android:backgroundTint="#0EFFE1"
+        android:text="Cancel"
+        android:textColor="#141010"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.221"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.955" />
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="117dp"
+        android:layout_height="62dp"
+        android:backgroundTint="#0EFFE1"
+        android:text="Submit"
+        android:textColor="#141010"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.772"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.955" />
+
+    <EditText
+        android:id="@+id/txtEdit"
+        android:layout_width="410dp"
+        android:layout_height="68dp"
+        android:ems="10"
+        android:hint="Enter Your Message"
+        android:inputType="text"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.352"
+        tools:layout_editor_absoluteX="0dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

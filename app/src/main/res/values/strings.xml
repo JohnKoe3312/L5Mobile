@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="txtTitle">Welcome to KMD</string>
+    <string name="txtBody">This is my text</string>
+</resources>
